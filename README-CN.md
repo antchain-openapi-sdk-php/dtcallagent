@@ -9,7 +9,7 @@
 ### Composer
 
 ```bash
-composer require antchain/dtcallagent
+composer require antchain/DTCALLAGENT
 ```
 
 ## 问题

@@ -7,7 +7,7 @@ English | [简体中文](README-CN.md)
 ### Composer
 
 ```bash
-composer require antchain/dtcallagent
+composer require antchain/DTCALLAGENT
 ```
 
 ## Issues
